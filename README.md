@@ -6,7 +6,7 @@
 
 Covers RK3588 / RK3588S, RK3576, RK3566 / RK3568, and RV1106 / RV1126.
 
-**111 entries** · Last updated: 2026-11-08
+**112 entries** · Last updated: 2026-11-22
 
 Most Rockchip lists go stale. This one is run differently:
 
@@ -18,7 +18,7 @@ Most Rockchip lists go stale. This one is run differently:
 ## Contents
 
 - [Boards & Vendors](#boards--vendors) — 16 entries
-- [OS, Bootloader & Kernel](#os-bootloader--kernel) — 19 entries
+- [OS, Bootloader & Kernel](#os-bootloader--kernel) — 20 entries
 - [RKNN, RKLLM & AI Toolchain](#rknn-rkllm--ai-toolchain) — 15 entries
 - [Models & Deployment](#models--deployment) — 20 entries
 - [Multimedia](#multimedia) — 14 entries
@@ -55,6 +55,7 @@ Most Rockchip lists go stale. This one is run differently:
 - [Rockchip U-Boot](https://github.com/rockchip-linux/u-boot) - Rockchip's U-Boot fork aligned with its BSP releases, still referenced by many vendor SDKs.
 - [Rockchip rkbin](https://github.com/rockchip-linux/rkbin) - The binary blobs every Rockchip boot flow needs, including DDR initialisation and trusted-firmware components per SoC.
 - [EDK2 RK3588](https://github.com/edk2-porting/edk2-rk3588) - A UEFI firmware port for RK3588 boards that lets them boot standard ARM64 installers and operating systems like a small PC.
+- [EDK2 RK3576](https://github.com/gahingwoo/edk2-rk3576) - EDK2/TianoCore UEFI firmware for RK3576 boards (Radxa ROCK 4D, ArmSoM CM5-IO, TaishanPi 3M), booting Fedora from NVMe and, with its companion Windows-on-Arm driver repo, Windows 11 from eMMC; ships a WebUSB browser flasher and docs site.
 - [meta-rockchip (community)](https://github.com/JeffyCN/meta-rockchip) - A feature-rich Yocto layer for Rockchip platforms, notable for wiring up multimedia and graphics acceleration in custom builds.
 - [meta-rockchip (Yocto Project)](https://git.yoctoproject.org/meta-rockchip) - The Yocto Project's own BSP layer for publicly available Rockchip boards, kept close to upstream kernel and bootloader versions.
 - [Khadas Fenix](https://github.com/khadas/fenix) - Khadas's build environment that produces Ubuntu and Debian images for its boards, including the RK3588S-based Edge2.

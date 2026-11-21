@@ -6,7 +6,7 @@
 
 覆盖 RK3588 / RK3588S、RK3576、RK3566 / RK3568、RV1106 / RV1126。
 
-**共 111 条** · 最后更新：2026-11-08
+**共 112 条** · 最后更新：2026-11-22
 
 多数 Rockchip 名单会慢慢过期，这份按另一套规矩运行：
 
@@ -18,7 +18,7 @@
 ## 板块
 
 - 板卡与厂商 — 16 条
-- 操作系统、引导与内核 — 19 条
+- 操作系统、引导与内核 — 20 条
 - RKNN、RKLLM 与 AI 工具链 — 15 条
 - 模型与部署 — 20 条
 - 多媒体 — 14 条
@@ -55,6 +55,7 @@
 - [Rockchip U-Boot](https://github.com/rockchip-linux/u-boot) - 与瑞芯微 BSP 发布对齐的 U-Boot 分支，仍被许多厂商 SDK 引用。
 - [Rockchip rkbin](https://github.com/rockchip-linux/rkbin) - 瑞芯微启动流程必需的二进制组件，包括各 SoC 的 DDR 初始化与可信固件部分。
 - [EDK2 RK3588](https://github.com/edk2-porting/edk2-rk3588) - RK3588 的 UEFI 固件移植，让板子能像小 PC 一样启动标准 ARM64 安装程序与操作系统。
+- [EDK2 RK3576](https://github.com/gahingwoo/edk2-rk3576) - 面向 RK3576 板卡（Radxa ROCK 4D、ArmSoM CM5-IO、泰山派 3M）的 EDK2/TianoCore UEFI 固件：可从 NVMe 启动 Fedora，配合其 Windows on Arm 驱动仓还能从 eMMC 启动 Windows 11；自带 WebUSB 浏览器刷机工具与文档站。
 - [meta-rockchip (community)](https://github.com/JeffyCN/meta-rockchip) - 内容丰富的瑞芯微 Yocto 层，特点是为定制构建接好了多媒体与图形加速。
 - [meta-rockchip (Yocto Project)](https://git.yoctoproject.org/meta-rockchip) - Yocto 项目自己的瑞芯微 BSP 层，面向公开发售的板卡，版本紧跟上游内核与引导程序。
 - [Khadas Fenix](https://github.com/khadas/fenix) - Khadas 的构建环境，为其板卡生成 Ubuntu 与 Debian 镜像，包括 RK3588S 的 Edge2。
