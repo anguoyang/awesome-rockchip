@@ -161,7 +161,3 @@ Most Rockchip lists go stale. This one is run differently:
 ## Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md). In short: one line per entry (name + link + one-sentence description), the link must be live, and the project must be directly relevant to Rockchip platforms and either active in the last 12 months or a stable official baseline.
-
----
-
-The list itself is released under [CC0 1.0](LICENSE) (public domain); linked projects keep their own licenses.
